@@ -1,1 +1,1 @@
-I don't know. There's some baseline work that needs to done, and I'd like to get that out of the way first. Then I'll come up with where to go.
+I don't know. There's some baseline work that needs to done, and I'd like to get that out of the way first. Then I'll come up with where to go. One of the first things I'm considering is making a good control flow for writing tests for other people's bug reports.
